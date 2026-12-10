@@ -55,11 +55,13 @@ class TestServerClientSystem:
         server_dir = project_root / "server"
         port = _free_port()
         url = f"http://127.0.0.1:{port}"
-        log_path = tmp_path_factory.mktemp("java-server") / "server.log"
+        run_dir = tmp_path_factory.mktemp("java-server")
+        log_path = run_dir / "server.log"
+        jar = server_dir / "HomeTask04Java.jar"
         with log_path.open("w", encoding="utf-8") as log:
             process = Popen(
-                [str(Path(java).resolve()), "-jar", "HomeTask04Java.jar", str(port)],
-                cwd=server_dir,
+                [str(Path(java).resolve()), "-jar", str(jar), str(port)],
+                cwd=run_dir,
                 stdin=PIPE,
                 stdout=log,
                 stderr=log,
