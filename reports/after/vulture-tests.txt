@@ -1,0 +1,9 @@
+$ vulture tests
+tests/ru/hse/client/test_static_analysis_regressions.py:60: unused attribute 'text' (60% confidence)
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:125: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:111: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:266: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:329: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:603: unused attribute 'side_effect' (60% confidence)
+
+Exit code: 3
